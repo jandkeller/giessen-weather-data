@@ -2,14 +2,14 @@
   "schema_version": 2,
   "station_id": "01639",
   "station_name": "Gießen/Wettenberg",
-  "checked_at": "2026-12-06T19:29:04.348529Z",
+  "checked_at": "2026-12-07T01:27:23.712253Z",
   "archive_start": "2020-01-01T00:00:00Z",
   "schedule": "0,30 * * * *",
   "resolution_seconds": 3600,
   "aggregation": "mean of six instantaneous 10-minute observations per completed UTC hour",
   "publication_grace_seconds": 3600,
-  "expected_hours_before": "2026-12-06T18:00:00Z",
-  "expected_hour_count": 60762,
+  "expected_hours_before": "2026-12-07T00:00:00Z",
+  "expected_hour_count": 60768,
   "missing_hour_count": 723,
   "incomplete_10min_hour_count": 760,
   "missing_hour_first_100": [
@@ -114,12 +114,12 @@
     "2023-09-02T06:00:00Z",
     "2023-09-02T07:00:00Z"
   ],
-  "aggregate_hour_count": 60003,
+  "aggregate_hour_count": 60009,
   "fallback_hour_count": 37,
   "historical_checked_at": "2026-12-02T04:05:08.616079Z",
   "download_errors": [],
   "yesterday": {
-    "kelvin_days": 17.61875,
+    "kelvin_days": 21.504166666666666,
     "covered_seconds": 86400.0,
     "hourly_fallback_seconds": 0.0,
     "ten_minute_seconds": 86400.0,
@@ -128,15 +128,15 @@
   },
   "forecast": {
     "station_id": "10532",
-    "issued_at": "2026-12-06T15:00:00Z",
-    "checked_at": "2026-12-06T19:29:04.348529Z",
-    "file": "forecast/runs/1796569200-6d3e9ae1fa3cf7df.csv",
-    "sha256": "6d3e9ae1fa3cf7dfbacc092996a4c2b0ff327374e4b6d0bb97ce6d7b3abc7d34",
+    "issued_at": "2026-12-06T21:00:00Z",
+    "checked_at": "2026-12-07T01:27:23.712253Z",
+    "file": "forecast/runs/1796590800-6dfb018015dd11e1.csv",
+    "sha256": "6dfb018015dd11e10e05db84b308ddf54fc4431163291f3553ae1acc2cfff3e3",
     "available": true,
     "download_ok": true,
     "points": 247,
-    "first_timestamp": 1796572800,
-    "last_timestamp": 1797458400
+    "first_timestamp": 1796594400,
+    "last_timestamp": 1797480000
   },
   "attribution": "Deutscher Wetterdienst (DWD), CC BY 4.0; current data provisional"
 }
