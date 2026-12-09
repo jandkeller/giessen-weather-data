@@ -2,14 +2,14 @@
   "schema_version": 2,
   "station_id": "01639",
   "station_name": "Gießen/Wettenberg",
-  "checked_at": "2026-12-08T22:14:24.874347Z",
+  "checked_at": "2026-12-09T06:58:54.163224Z",
   "archive_start": "2020-01-01T00:00:00Z",
   "schedule": "0,30 * * * *",
   "resolution_seconds": 3600,
   "aggregation": "mean of six instantaneous 10-minute observations per completed UTC hour",
   "publication_grace_seconds": 3600,
-  "expected_hours_before": "2026-12-08T21:00:00Z",
-  "expected_hour_count": 60813,
+  "expected_hours_before": "2026-12-09T05:00:00Z",
+  "expected_hour_count": 60821,
   "missing_hour_count": 723,
   "incomplete_10min_hour_count": 760,
   "missing_hour_first_100": [
@@ -114,12 +114,12 @@
     "2023-09-02T06:00:00Z",
     "2023-09-02T07:00:00Z"
   ],
-  "aggregate_hour_count": 60053,
+  "aggregate_hour_count": 60062,
   "fallback_hour_count": 37,
-  "historical_checked_at": "2026-12-02T04:05:08.616079Z",
+  "historical_checked_at": "2026-12-09T06:58:54.163224Z",
   "download_errors": [],
   "yesterday": {
-    "kelvin_days": 22.219444444444445,
+    "kelvin_days": 20.78194444444445,
     "covered_seconds": 86400.0,
     "hourly_fallback_seconds": 0.0,
     "ten_minute_seconds": 86400.0,
@@ -128,15 +128,15 @@
   },
   "forecast": {
     "station_id": "10532",
-    "issued_at": "2026-12-08T15:00:00Z",
-    "checked_at": "2026-12-08T22:14:24.874347Z",
-    "file": "forecast/runs/1796742000-102c7f6bcea9ede0.csv",
-    "sha256": "102c7f6bcea9ede02a52933c587e71a7423cc7601a8deedf9d2b17af26bc79c8",
+    "issued_at": "2026-12-09T03:00:00Z",
+    "checked_at": "2026-12-09T06:58:54.163224Z",
+    "file": "forecast/runs/1796785200-eef997e024e0df48.csv",
+    "sha256": "eef997e024e0df48e41e72b24b8cc79446f5681e8ee3d4aff03e08a6a4b8de7d",
     "available": true,
     "download_ok": true,
     "points": 247,
-    "first_timestamp": 1796745600,
-    "last_timestamp": 1797631200
+    "first_timestamp": 1796788800,
+    "last_timestamp": 1797674400
   },
   "attribution": "Deutscher Wetterdienst (DWD), CC BY 4.0; current data provisional"
 }
