@@ -2,14 +2,14 @@
   "schema_version": 2,
   "station_id": "01639",
   "station_name": "Gießen/Wettenberg",
-  "checked_at": "2026-12-30T00:10:29.583926Z",
+  "checked_at": "2026-12-30T06:59:56.195765Z",
   "archive_start": "2020-01-01T00:00:00Z",
   "schedule": "0,30 * * * *",
   "resolution_seconds": 3600,
   "aggregation": "mean of six instantaneous 10-minute observations per completed UTC hour",
   "publication_grace_seconds": 3600,
-  "expected_hours_before": "2026-12-29T23:00:00Z",
-  "expected_hour_count": 61319,
+  "expected_hours_before": "2026-12-30T05:00:00Z",
+  "expected_hour_count": 61325,
   "missing_hour_count": 723,
   "incomplete_10min_hour_count": 760,
   "missing_hour_first_100": [
@@ -114,29 +114,29 @@
     "2023-09-02T06:00:00Z",
     "2023-09-02T07:00:00Z"
   ],
-  "aggregate_hour_count": 60559,
+  "aggregate_hour_count": 60566,
   "fallback_hour_count": 37,
   "historical_checked_at": "2026-12-23T15:56:14.531875Z",
   "download_errors": [],
   "yesterday": {
-    "kelvin_days": 12.927083333333332,
-    "covered_seconds": 82800.0,
+    "kelvin_days": 13.457638888888887,
+    "covered_seconds": 86400.0,
     "hourly_fallback_seconds": 0.0,
-    "ten_minute_seconds": 82800.0,
+    "ten_minute_seconds": 86400.0,
     "requested_seconds": 86400.0,
-    "complete": false
+    "complete": true
   },
   "forecast": {
     "station_id": "10532",
-    "issued_at": "2026-12-29T21:00:00Z",
-    "checked_at": "2026-12-30T00:10:29.583926Z",
-    "file": "forecast/runs/1798578000-4fef36573a739e83.csv",
-    "sha256": "4fef36573a739e83050f0f9b3e8308dcae838912cad4a2118e288c471591d044",
+    "issued_at": "2026-12-30T03:00:00Z",
+    "checked_at": "2026-12-30T06:59:56.195765Z",
+    "file": "forecast/runs/1798599600-c0eda903dae7e10d.csv",
+    "sha256": "c0eda903dae7e10d412d4ca8c1cef40a398850f19758696c967615717c435131",
     "available": true,
     "download_ok": true,
     "points": 247,
-    "first_timestamp": 1798581600,
-    "last_timestamp": 1799467200
+    "first_timestamp": 1798603200,
+    "last_timestamp": 1799488800
   },
   "attribution": "Deutscher Wetterdienst (DWD), CC BY 4.0; current data provisional"
 }
